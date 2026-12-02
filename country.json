@@ -1,0 +1,420 @@
+{
+  "name": "Sierra Leone",
+  "slug": "sierra-leone",
+  "iso2": "SL",
+  "accent": "#1EB53A",
+  "capital": "Freetown",
+  "officialName": "Republic of Sierra Leone",
+  "tagline": "Freetown desks for President Julius Maada Bio",
+  "population": "About 8.6 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "English",
+    "Krio"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names President Julius Maada Bio and the Freetown Cabinet",
+    "Separates basic education from health, finance and social welfare",
+    "Routes by province, district and chiefdom, from Freetown and Makeni to Kenema and Bo"
+  ],
+  "priorityServices": [
+    "health",
+    "basic-education",
+    "finance",
+    "internal",
+    "agriculture",
+    "social-welfare"
+  ],
+  "nationalFocus": "District and chiefdom counters under President Julius Maada Bio's Cabinet.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Chiefdom"
+    ],
+    "regions": [
+      {
+        "name": "Western Area",
+        "districts": [
+          {
+            "name": "Western Area Urban",
+            "areas": [
+              "Central Freetown",
+              "East End"
+            ]
+          },
+          {
+            "name": "Western Area Rural",
+            "areas": [
+              "Waterloo",
+              "York"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern",
+        "districts": [
+          {
+            "name": "Bombali",
+            "areas": [
+              "Makeni",
+              "Binkolo"
+            ]
+          },
+          {
+            "name": "Port Loko",
+            "areas": [
+              "Port Loko",
+              "Lunsar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eastern",
+        "districts": [
+          {
+            "name": "Kenema",
+            "areas": [
+              "Kenema",
+              "Blama"
+            ]
+          },
+          {
+            "name": "Kono",
+            "areas": [
+              "Koidu",
+              "Tombodu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Southern",
+        "districts": [
+          {
+            "name": "Bo",
+            "areas": [
+              "Bo",
+              "Tikonko"
+            ]
+          },
+          {
+            "name": "Bonthe",
+            "areas": [
+              "Bonthe",
+              "Mattru"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The President is head of state and head of government and appoints the Cabinet.",
+  "executive": "President Julius Maada Bio leads the Cabinet from Freetown. Checked 2 December 2026.",
+  "repoDescription": "Sierra Leone citizen desk for President Julius Maada Bio's Cabinet in Freetown, including the Ministry of Health, the Ministry of Basic and Senior Secondary Education, and the Ministry of Finance.",
+  "sources": [
+    "https://www.statehouse.gov.sl/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Sierra_Leone"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry for government hospitals, peripheral health units and the public-health programmes the districts deliver.",
+      "services": [
+        {
+          "name": "Peripheral-unit card",
+          "description": "Open a card at the peripheral health unit for your chiefdom."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the unit for a referral into the district hospital."
+        },
+        {
+          "name": "Immunisation entry",
+          "description": "Ask the unit to record a missing immunisation."
+        }
+      ],
+      "commonIssues": [
+        "Card still held in another district",
+        "Referral has no unit stamp",
+        "Dose given in another district is missing"
+      ],
+      "documentTips": [
+        "Bring a birth record or an identity paper.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a peripheral-health card",
+          "steps": [
+            {
+              "title": "Name the chiefdom",
+              "body": "Makeni and Kenema are different units."
+            },
+            {
+              "title": "Keep the stamped slip",
+              "body": "Do not travel on an unsigned note."
+            },
+            {
+              "title": "Bring identity",
+              "body": "A verbal list is not written on without it."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "basic-education",
+      "name": "Ministry of Basic and Senior Secondary Education",
+      "icon": "GraduationCap",
+      "description": "The ministry for basic and senior-secondary schools, separate from the technical and higher-education ministry.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Ask the district education office for a school place."
+        },
+        {
+          "name": "BECE result check",
+          "description": "Ask how a basic-education certificate result is verified."
+        },
+        {
+          "name": "School-transfer",
+          "description": "Move a pupil when the family changes district."
+        }
+      ],
+      "commonIssues": [
+        "School says the chiefdom is outside its zone",
+        "Result name differs from the birth record",
+        "Transfer refused because the old school has not released the file"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's identity are required.",
+        "Quote the candidate number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a school place",
+          "steps": [
+            {
+              "title": "Name the chiefdom",
+              "body": "Bo and Bonthe do not share one roll."
+            },
+            {
+              "title": "Quote the candidate number",
+              "body": "A family name alone will not find the student."
+            },
+            {
+              "title": "Get the release",
+              "body": "The new district will not open a file without it."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The finance ministry for the revenue authority and the budget papers contractors are asked to show.",
+      "services": [
+        {
+          "name": "Tax-identification request",
+          "description": "Ask the revenue authority for a tax identification number."
+        },
+        {
+          "name": "Clearance request",
+          "description": "Request a clearance a public body has asked for."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a payment already made."
+        }
+      ],
+      "commonIssues": [
+        "Request refused because the identity paper does not match",
+        "Clearance older than the body's window",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "The name and the identity paper must agree.",
+        "Quote the tax number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a tax identification number",
+          "steps": [
+            {
+              "title": "Match the identity paper",
+              "body": "A trading name is not the taxpayer."
+            },
+            {
+              "title": "Quote the tax number",
+              "body": "A business name is not unique."
+            },
+            {
+              "title": "Give the month",
+              "body": "The treasury will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "The internal-affairs ministry for civil registration support, immigration papers and the police extract used when a document is lost.",
+      "services": [
+        {
+          "name": "Civil-registration extract",
+          "description": "Ask for a birth or death extract the civil registry holds."
+        },
+        {
+          "name": "Police extract",
+          "description": "Request the extract a lost-document file needs."
+        },
+        {
+          "name": "Immigration-file enquiry",
+          "description": "Ask about an immigration file."
+        }
+      ],
+      "commonIssues": [
+        "Extract spelling differs from the school record",
+        "Extract missing the station and the date",
+        "File number not recognised"
+      ],
+      "documentTips": [
+        "Say whether you need the original entry.",
+        "Note both."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a civil-registration extract",
+          "steps": [
+            {
+              "title": "Say which version",
+              "body": "The wrong version is a second fee."
+            },
+            {
+              "title": "Keep the report number",
+              "body": "Education and finance desks ask for it."
+            },
+            {
+              "title": "Use both numbers",
+              "body": "A name search is not reliable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Food Security",
+      "icon": "Wheat",
+      "description": "The agriculture and food-security ministry for farmer registration and district extension.",
+      "services": [
+        {
+          "name": "Farmer listing",
+          "description": "List a holding with the district agriculture office."
+        },
+        {
+          "name": "Food-security support",
+          "description": "Ask whether a listed farmer is on a food-security support list."
+        },
+        {
+          "name": "Livestock-movement paper",
+          "description": "Obtain the paper required to move animals between districts."
+        }
+      ],
+      "commonIssues": [
+        "Holding described only by a market name",
+        "Name missing after a chiefdom move",
+        "Paper refused without a veterinary note"
+      ],
+      "documentTips": [
+        "Name the chiefdom and the crop.",
+        "Quote the farmer number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a farm holding",
+          "steps": [
+            {
+              "title": "Name the chiefdom",
+              "body": "Market day is not the holding."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new list is not opened under a different spelling."
+            },
+            {
+              "title": "Carry the note",
+              "body": "A checkpoint asks for the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-welfare",
+      "name": "Ministry of Social Welfare",
+      "icon": "HandHeart",
+      "description": "The social-welfare ministry for assistance programmes that are separate from the health ministry's clinical file.",
+      "services": [
+        {
+          "name": "Assistance application",
+          "description": "Apply for social assistance through the district office."
+        },
+        {
+          "name": "Payment complaint",
+          "description": "Report a missed assistance payment."
+        },
+        {
+          "name": "Child-welfare enquiry",
+          "description": "Open an enquiry when a child's care arrangement needs a welfare officer."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the household documents",
+        "Complaint has no identity reference and no month",
+        "File opened under the wrong caregiver"
+      ],
+      "documentTips": [
+        "Every person you list needs an identity document or a birth record.",
+        "Quote both."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for social assistance",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The office will not guess who lives in the house."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            },
+            {
+              "title": "Name the caregiver",
+              "body": "The district office visits the address you give."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
